@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Dónde lo puedo ver?</title>
+<meta name="description" content="Busca una película y descubre en qué país está disponible en streaming, con opción de cambiar tu región al instante.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a0e13">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <div class="demo-banner" id="demo-banner" style="display:none;">
+    ⚠️ Modo demostración: <strong>todavía no busca películas reales.</strong> Escribe la palabra <strong>"ejemplo"</strong> para ver los 3 resultados de prueba — cualquier otra búsqueda (Batman, Matrix...) no encontrará nada hasta que se conecte una clave de TMDB real.
+  </div>
+
+  <header class="hero">
+    <h1 class="display">¿Dónde lo puedo <span class="accent">ver</span>?</h1>
+    <p>Busca cualquier película. Te decimos si está en tu catálogo o en cuál cambiar para verla.</p>
+  </header>
+
+  <div class="platform-row" id="platform-row"></div>
+
+  <div class="search-box">
+    <input type="text" id="search-input" placeholder="Escribe el nombre de una película..." autocomplete="off">
+    <p id="demo-hint" style="display:none; color: var(--gold); font-size:12.5px; margin:8px 2px 0;">💡 En modo demo, escribe "ejemplo" para ver resultados de prueba.</p>
+    <div class="results-dropdown" id="results-dropdown" style="display:none;"></div>
+  </div>
+
+  <div id="status-area"></div>
+
+  <footer class="disclosure">Algunos enlaces son de afiliado — si te suscribes a través de ellos, podemos recibir una comisión sin coste adicional para ti.</footer>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
