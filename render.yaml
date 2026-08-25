@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: dondever
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/server.js
+    envVars:
+      - key: TMDB_API_KEY
+        sync: false
